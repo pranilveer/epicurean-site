@@ -5,8 +5,13 @@ export default defineConfig({
   plugins: [react()],
   root: '.',
   publicDir: 'public',
+  esbuild: {
+    target: 'esnext',
+  },
   build: {
     outDir: 'dist',
+    target: 'esnext',
+    minify: 'terser',
   },
   test: {
     environment: 'jsdom',
